@@ -32,45 +32,45 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-01 by State Bank of Pakistan — 35 rates. Updated 2026-12-02.</summary>
+<summary>Table as text: published 2026-12-02 by State Bank of Pakistan — 35 rates. Updated 2026-12-03.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AED | PKR | reference | 75.2563 |
-| ARS | PKR | reference | 0.1717 |
-| AUD | PKR | reference | 183.8898 |
-| BDT | PKR | reference | 2.1989 |
-| BHD | PKR | reference | 733.0629 |
-| BRL | PKR | reference | 49.6344 |
-| CAD | PKR | reference | 193.9659 |
-| CHF | PKR | reference | 329.2844 |
-| CNH | PKR | reference | 41.531 |
-| CNY | PKR | reference | 41.5369 |
-| DKK | PKR | reference | 40.3671 |
-| EUR | PKR | reference | 301.7059 |
-| GBP | PKR | reference | 361.2151 |
-| HKD | PKR | reference | 35.2652 |
-| IDR | PKR | reference | 0.0151 |
-| INR | PKR | reference | 2.9938 |
-| JPY | PKR | reference | 1.7297 |
-| KRW | PKR | reference | 0.2084 |
-| KWD | PKR | reference | 894.0688 |
-| KZT | PKR | reference | 0.6059 |
-| LKR | PKR | reference | 0.8303 |
-| MXN | PKR | reference | 14.11 |
-| MYR | PKR | reference | 66.8929 |
-| NOK | PKR | reference | 28.2423 |
-| NZD | PKR | reference | 150.3347 |
-| OMR | PKR | reference | 717.907 |
-| QAR | PKR | reference | 75.8251 |
-| RUB | PKR | reference | 3.3458 |
-| SAR | PKR | reference | 73.652 |
-| SEK | PKR | reference | 26.9752 |
-| SGD | PKR | reference | 214.1899 |
-| THB | PKR | reference | 8.1631 |
-| TRY | PKR | reference | 5.437 |
-| USD | PKR | reference | 276.4014 |
-| ZAR | PKR | reference | 15.9575 |
+| AED | PKR | reference | 75.2429 |
+| ARS | PKR | reference | 0.1709 |
+| AUD | PKR | reference | 183.3721 |
+| BDT | PKR | reference | 2.196 |
+| BHD | PKR | reference | 732.9819 |
+| BRL | PKR | reference | 49.4186 |
+| CAD | PKR | reference | 193.7745 |
+| CHF | PKR | reference | 325.8898 |
+| CNH | PKR | reference | 41.49 |
+| CNY | PKR | reference | 41.499 |
+| DKK | PKR | reference | 40.1728 |
+| EUR | PKR | reference | 300.2216 |
+| GBP | PKR | reference | 359.8901 |
+| HKD | PKR | reference | 35.2624 |
+| IDR | PKR | reference | 0.015 |
+| INR | PKR | reference | 2.9657 |
+| JPY | PKR | reference | 1.7168 |
+| KRW | PKR | reference | 0.2083 |
+| KWD | PKR | reference | 893.3921 |
+| KZT | PKR | reference | 0.6078 |
+| LKR | PKR | reference | 0.8301 |
+| MXN | PKR | reference | 14.0429 |
+| MYR | PKR | reference | 66.3556 |
+| NOK | PKR | reference | 28.1956 |
+| NZD | PKR | reference | 150.1108 |
+| OMR | PKR | reference | 717.8277 |
+| QAR | PKR | reference | 75.8167 |
+| RUB | PKR | reference | 3.3386 |
+| SAR | PKR | reference | 73.638 |
+| SEK | PKR | reference | 26.8478 |
+| SGD | PKR | reference | 213.6035 |
+| THB | PKR | reference | 8.1214 |
+| TRY | PKR | reference | 5.4337 |
+| USD | PKR | reference | 276.3708 |
+| ZAR | PKR | reference | 15.8591 |
 
 </details>
 
